@@ -16,11 +16,7 @@ const settingsRoutes = require("./settingsRoutes");
 dotenv.config({ path: path.resolve(__dirname, "../.env") });
 
 // Ensure correct MongoDB Atlas connection string is used if missing or incorrect
-const CORRECT_ATLAS_URI = "mongodb+srv://Myntra:Kaushal12345@cluster0.h8ak5ij.mongodb.net/myntra?retryWrites=true&w=majority";
-const currentUri = process.env.MONGO_URI || "";
-if (!currentUri || currentUri.includes("Kaushal2412") || currentUri.includes("Pass%40123") || currentUri.includes("x0ebtdb.mongodb.net")) {
-  process.env.MONGO_URI = CORRECT_ATLAS_URI;
-}
+
 
 const app = express();
 
